@@ -1,7 +1,10 @@
 [project]
-name = "brave-history-mcp-server"
+name = "iflow-mcp_ronantakizawa-brave-history-mcp-server"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.10.1",
 ]
+
+[project.scripts]
+iflow-mcp_ronantakizawa-brave-history-mcp-server = "mcp_server:main"

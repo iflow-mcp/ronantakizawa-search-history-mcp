@@ -865,5 +865,10 @@ def get_most_visited(limit: int = 20, browser: Literal["brave", "safari", "chrom
     return "\n".join(output)
 
 
-if __name__ == "__main__":
+
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()

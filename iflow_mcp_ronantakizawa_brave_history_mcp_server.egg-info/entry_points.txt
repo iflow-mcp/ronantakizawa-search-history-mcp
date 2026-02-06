@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_ronantakizawa-brave-history-mcp-server = mcp_server:main
